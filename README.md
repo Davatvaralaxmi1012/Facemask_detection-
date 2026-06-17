@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎭 MaskGuard AI — Real-Time Face Mask Detection System
 
 A complete face mask detection system using CNN deep learning, OpenCV, and Flask with a premium web dashboard.
@@ -50,3 +51,6 @@ Facemask/
 ├── dataset/                # Training images (3 classes)
 └── reports/                # Daily violation reports
 ```
+=======
+# Facemask_detection-
+>>>>>>> 72cd49ba5727932cd18698eaa05ebc1001973182
